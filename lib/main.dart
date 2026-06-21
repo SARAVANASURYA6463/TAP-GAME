@@ -16,7 +16,7 @@ class Gamepage extends StatelessWidget{
         children: [
           Container(
             color: Colors.red,
-            height: MediaQuery.of(c.3+ntext).size.height/2,
+            height: MediaQuery.of(context).size.height/2,
             width: double.infinity,
             child: Center(
               child: MaterialButton(onPressed:(){
